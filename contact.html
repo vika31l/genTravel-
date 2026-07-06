@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Gen.T</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header id="siteHeader" class="scrolled">
+  <div class="container">
+    <nav>
+      <a href="index.html" class="logo">Gen<span>.</span>T</a>
+      <ul class="nav-links">
+        <li><a href="philosophy.html" data-i18n="nav.philosophy">Philosophy</a></li>
+        <li><a href="journeys.html" data-i18n="nav.journeys">Journeys</a></li>
+        <li><a href="process.html" data-i18n="nav.process">Process</a></li>
+        <li><a href="contact.html" class="active" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+            <div class="nav-right">
+        <a href="plan.html" class="nav-cta" data-i18n="nav.beginJourney">Begin a Journey</a>
+      <div class="header-controls">
+        <div class="lang-switch">
+          <button class="lang-btn" data-lang="en" onclick="applyLanguage('en')">EN</button>
+          <button class="lang-btn" data-lang="ru" onclick="applyLanguage('ru')">RU</button>
+          <button class="lang-btn" data-lang="uz" onclick="applyLanguage('uz')">UZ</button>
+        </div>
+        <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme">☾</button>
+      </div>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero" style="padding-bottom:60px;">
+  <div class="container page-hero-inner">
+    <div class="eyebrow" data-i18n="contact.hero.eyebrow">BEGIN A JOURNEY</div>
+    <h1 data-i18n="contact.hero.h1">Tell us where you're curious about.</h1>
+    <p class="lede" data-i18n="contact.hero.lede">A specialist will get back to you within two working days with initial thoughts — not a sales call, an actual response to what you wrote.</p>
+  </div>
+</section>
+
+<section class="contact" style="padding-top:70px;">
+  <div class="container contact-grid">
+    <div>
+      <div class="eyebrow" style="margin-bottom:18px;" data-i18n="contact.details.eyebrow">GET IN TOUCH</div>
+      <h2 data-i18n="contact.details.h2">Studio details</h2>
+      <p class="lede" data-i18n="contact.details.lede">Prefer to talk it through first? Reach out directly — we're a small team and you'll always speak with the person handling your itinerary, not a rotating desk.</p>
+      <div class="contact-detail">
+        <div><span data-i18n="contact.label.studio">Studio — </span>Tashkent, Uzbekistan</div>
+        <div><span data-i18n="contact.label.email">Email — </span>hello@gentravel.uz</div>
+        <div><span data-i18n="contact.label.phone">Phone — </span>+998 (0) 71 000 00 00</div>
+        <div><span data-i18n="contact.label.hours">Hours — </span><span data-i18n="contact.hours.value">Mon–Fri, 10:00–19:00 (UZT)</span></div>
+      </div>
+    </div>
+    <form id="inquiryForm" onsubmit="event.preventDefault(); showThankYouModal(); this.reset();">
+      <div class="form-row">
+        <div>
+          <label for="name" data-i18n="form.name">Full name</label>
+          <input id="name" type="text" placeholder="Your name" data-i18n-placeholder="form.name.ph" required>
+        </div>
+        <div>
+          <label for="email" data-i18n="form.email">Email</label>
+          <input id="email" type="email" placeholder="you@example.com" data-i18n-placeholder="form.email.ph" required>
+        </div>
+      </div>
+      <div class="form-row">
+        <div>
+          <label for="dest" data-i18n="form.dest">Destination in mind</label>
+          <input id="dest" type="text" placeholder="e.g. Japan, Italy, undecided" data-i18n-placeholder="form.dest.ph">
+        </div>
+        <div>
+          <label for="dates" data-i18n="form.dates">Rough dates</label>
+          <input id="dates" type="text" placeholder="e.g. March 2027" data-i18n-placeholder="form.dates.ph">
+        </div>
+      </div>
+      <div>
+        <label for="msg" data-i18n="form.msg">What are you hoping for?</label>
+        <textarea id="msg" placeholder="Tell us a little about the trip you're imagining..." data-i18n-placeholder="form.msg.ph"></textarea>
+      </div>
+      <button class="submit-btn" type="submit" data-i18n="form.submit">Send inquiry</button>
+    </form>
+  </div>
+</section>
+
+<div class="modal-overlay" id="thankYouModal" onclick="if(event.target===this) closeThankYouModal();">
+  <div class="modal-card">
+    <button class="modal-dismiss" onclick="closeThankYouModal()" aria-label="Close">✕</button>
+    <div class="modal-icon">✓</div>
+    <p data-i18n="form.thanks">Thank you — a specialist will be in touch shortly.</p>
+    <button class="modal-close" onclick="closeThankYouModal()" data-i18n="form.modalClose">Close</button>
+  </div>
+</div>
+
+<footer>
+  <div class="container footer-inner">
+    <div class="footer-logo">Gen.T</div>
+    <ul class="footer-links">
+      <li><a href="philosophy.html" data-i18n="nav.philosophy">Philosophy</a></li>
+      <li><a href="journeys.html" data-i18n="nav.journeys">Journeys</a></li>
+        <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+    </ul>
+    <div class="footer-fine" data-i18n="footer.copy">© 2026 GEN.T TRAVEL — TASHKENT</div>
+  </div>
+</footer>
+
+<script src="translations.js"></script>
+<script src="script.js"></script>
+<script>
+  const params = new URLSearchParams(window.location.search);
+  const tour = params.get("tour");
+  const otherDest = params.get("other");
+
+  function applyTourPrefill(){
+    const destInput = document.getElementById("dest");
+    const combined = [tour, otherDest].filter(Boolean).join(" / ");
+    if (combined) destInput.value = combined;
+    if (tour){
+      const lang = localStorage.getItem("gent-lang") || "en";
+      const template = i18nText("form.tourPrefillPlaceholder", lang) || "Tell us a bit more about the \"{tour}\" itinerary...";
+      document.getElementById("msg").placeholder = template.replace("{tour}", tour);
+    }
+  }
+
+  document.addEventListener("DOMContentLoaded", applyTourPrefill);
+  document.addEventListener("gent-lang-changed", applyTourPrefill);
+
+  function showThankYouModal(){
+    document.getElementById("thankYouModal").classList.add("visible");
+  }
+  function closeThankYouModal(){
+    document.getElementById("thankYouModal").classList.remove("visible");
+  }
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeThankYouModal();
+  });
+</script>
+</body>
+</html>

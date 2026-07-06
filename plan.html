@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plan a Trip — Gen.T</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header id="siteHeader" class="scrolled">
+  <div class="container">
+    <nav>
+      <a href="index.html" class="logo">Gen<span>.</span>T</a>
+      <ul class="nav-links">
+        <li><a href="philosophy.html" data-i18n="nav.philosophy">Philosophy</a></li>
+        <li><a href="journeys.html" data-i18n="nav.journeys">Journeys</a></li>
+        <li><a href="process.html" data-i18n="nav.process">Process</a></li>
+        <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <a href="contact.html" class="nav-cta" data-i18n="nav.talkSpecialist">Talk to a Specialist</a>
+        <div class="header-controls">
+          <div class="lang-switch">
+            <button class="lang-btn" data-lang="en" onclick="applyLanguage('en')">EN</button>
+            <button class="lang-btn" data-lang="ru" onclick="applyLanguage('ru')">RU</button>
+            <button class="lang-btn" data-lang="uz" onclick="applyLanguage('uz')">UZ</button>
+          </div>
+          <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme">☾</button>
+        </div>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero" style="padding-bottom:60px;">
+  <div class="container page-hero-inner">
+    <div class="eyebrow" data-i18n="plan.hero.eyebrow">PLAN A TRIP</div>
+    <h1 data-i18n="plan.hero.h1">Let's rough out an itinerary.</h1>
+    <p class="lede" data-i18n="plan.hero.lede">Answer a few questions and we'll put together a shortlist of routes, each priced out with flights, hotel, transfers, insurance, and visa fees included. This is a starting point — every itinerary is still refined with a specialist before booking.</p>
+  </div>
+</section>
+
+<section class="journeys" style="padding-top:70px;">
+  <div class="container">
+
+    <div class="planner-steps">
+      <div class="planner-step-label current" id="steplabel-1" data-i18n="plan.steplabel.1">01 — DIRECTION</div>
+      <div class="planner-step-label" id="steplabel-2" data-i18n="plan.steplabel.2">02 — PREFERENCES</div>
+      <div class="planner-step-label" id="steplabel-3" data-i18n="plan.steplabel.3">03 — YOUR ITINERARIES</div>
+    </div>
+
+    <!-- STEP 1: DIRECTION -->
+    <div class="wizard-panel active" id="panel-1">
+      <div class="qa-block" style="margin-bottom:8px;">
+        <h3 data-i18n="plan.direction.question">Where are you starting from, and where are you headed?</h3>
+      </div>
+      <div class="direction-choices" style="margin-top:24px;">
+        <div class="direction-card" data-direction="inbound" onclick="selectDirection('inbound')">
+          <div class="eyebrow" data-i18n="plan.direction.inbound.eyebrow">COMING TO UZBEKISTAN</div>
+          <h3 data-i18n="plan.direction.inbound.title">Visit Uzbekistan</h3>
+          <p data-i18n="plan.direction.inbound.desc">You're travelling to Uzbekistan — Samarkand, Bukhara, Khiva, the Fergana Valley, or the Kyzylkum desert. We'll build the route from Tashkent outward.</p>
+        </div>
+        <div class="direction-card" data-direction="outbound" onclick="selectDirection('outbound')">
+          <div class="eyebrow" data-i18n="plan.direction.outbound.eyebrow">DEPARTING TASHKENT</div>
+          <h3 data-i18n="plan.direction.outbound.title">Travel abroad</h3>
+          <p data-i18n="plan.direction.outbound.desc">You're based in or near Tashkent and want a bespoke route elsewhere — Italy, Japan, Turkey, Iceland, and beyond.</p>
+        </div>
+      </div>
+      <div class="wizard-actions">
+        <button class="btn-primary-btn" id="toStep2Btn" onclick="goToStep(2)" disabled data-i18n="plan.continue">Continue →</button>
+      </div>
+    </div>
+
+    <!-- STEP 2: PREFERENCES (one question at a time) -->
+    <div class="wizard-panel" id="panel-2">
+
+      <div class="planner-progress" id="subqProgress" style="font-family:'IBM Plex Mono', monospace; font-size:11px; letter-spacing:0.06em; color: var(--text-soft); margin-bottom:22px;"></div>
+
+      <div class="qa-block sub-question" id="subq-destinations" data-sub-index="0">
+        <h3><span data-i18n="plan.q.dest.title">Which places are you most drawn to?</span> <span style="font-weight:300; color:var(--text-faint); font-size:13px;" data-i18n="plan.q.dest.note">(choose up to 3)</span></h3>
+        <div class="chip-row" data-group="destinations" data-direction-group="inbound" id="destRowInbound">
+          <div class="chip" data-value="tashkent" onclick="toggleDestination(this)" data-i18n="plan.dest.tashkent">Tashkent</div>
+          <div class="chip" data-value="samarkand" onclick="toggleDestination(this)" data-i18n="plan.dest.samarkand">Samarkand</div>
+          <div class="chip" data-value="bukhara" onclick="toggleDestination(this)" data-i18n="plan.dest.bukhara">Bukhara</div>
+          <div class="chip" data-value="khiva" onclick="toggleDestination(this)" data-i18n="plan.dest.khiva">Khiva</div>
+          <div class="chip" data-value="fergana" onclick="toggleDestination(this)" data-i18n="plan.dest.fergana">Fergana Valley</div>
+          <div class="chip" data-value="kyzylkum" onclick="toggleDestination(this)" data-i18n="plan.dest.kyzylkum">Kyzylkum Desert</div>
+          <div class="chip" data-value="chimgan" onclick="toggleDestination(this)" data-i18n="plan.dest.chimgan">Chimgan Mountains</div>
+          <div class="chip" data-value="other" onclick="toggleDestination(this)" data-i18n="plan.q.dest.other">Other</div>
+        </div>
+        <div class="chip-row" data-group="destinations" data-direction-group="outbound" id="destRowOutbound" style="display:none;">
+          <div class="chip" data-value="italy" onclick="toggleDestination(this)" data-i18n="plan.dest.italy">Italy</div>
+          <div class="chip" data-value="japan" onclick="toggleDestination(this)" data-i18n="plan.dest.japan">Japan</div>
+          <div class="chip" data-value="southafrica" onclick="toggleDestination(this)" data-i18n="plan.dest.southafrica">South Africa</div>
+          <div class="chip" data-value="ecuador" onclick="toggleDestination(this)" data-i18n="plan.dest.ecuador">Ecuador</div>
+          <div class="chip" data-value="turkey" onclick="toggleDestination(this)" data-i18n="plan.dest.turkey">Turkey</div>
+          <div class="chip" data-value="iceland" onclick="toggleDestination(this)" data-i18n="plan.dest.iceland">Iceland</div>
+          <div class="chip" data-value="nepal" onclick="toggleDestination(this)" data-i18n="plan.dest.nepal">Nepal</div>
+          <div class="chip" data-value="peru" onclick="toggleDestination(this)" data-i18n="plan.dest.peru">Peru</div>
+          <div class="chip" data-value="mozambique" onclick="toggleDestination(this)" data-i18n="plan.dest.mozambique">Mozambique</div>
+          <div class="chip" data-value="other" onclick="toggleDestination(this)" data-i18n="plan.q.dest.other">Other</div>
+        </div>
+        <div id="destMaxNote" style="display:none; font-size:12px; color:var(--brass); margin-top:10px;" data-i18n="plan.q.dest.maxNote">You've selected 3 — deselect one to choose another.</div>
+        <div id="destOtherWrap" style="display:none; margin-top:18px; max-width:420px;">
+          <label for="destOtherInput" style="font-family:'IBM Plex Mono', monospace; font-size:11px; letter-spacing:0.06em; text-transform:uppercase; color:var(--text-soft); display:block; margin-bottom:8px;" data-i18n="plan.q.dest.otherLabel">Which other destination(s)?</label>
+          <input type="text" id="destOtherInput" oninput="onDestOtherInput()" data-i18n-placeholder="plan.q.dest.otherPlaceholder" placeholder="Tell us where..." style="width:100%; background:transparent; border:none; border-bottom:1px solid var(--edge-25); padding:10px 2px; font-family:'Inter', sans-serif; font-size:15px; color:var(--night); outline:none;">
+        </div>
+      </div>
+
+      <div class="qa-block sub-question" id="subq-length" data-sub-index="1" style="display:none;">
+        <h3 data-i18n="plan.q.length.title">How long do you want to be away?</h3>
+        <div class="chip-row" data-group="length">
+          <div class="chip" data-value="short" onclick="toggleSingle(this,'length')" data-i18n="plan.q.length.short">5–7 days</div>
+          <div class="chip" data-value="medium" onclick="toggleSingle(this,'length')" data-i18n="plan.q.length.medium">8–14 days</div>
+          <div class="chip" data-value="long" onclick="toggleSingle(this,'length')" data-i18n="plan.q.length.long">15+ days</div>
+        </div>
+      </div>
+
+      <div class="qa-block sub-question" id="subq-budget" data-sub-index="2" style="display:none;">
+        <h3 data-i18n="plan.q.budget.title">What's your budget per person?</h3>
+        <div class="chip-row" data-group="budget">
+          <div class="chip" data-value="1" onclick="toggleSingle(this,'budget')" data-i18n="plan.q.budget.1">Under $2,000</div>
+          <div class="chip" data-value="2" onclick="toggleSingle(this,'budget')" data-i18n="plan.q.budget.2">$2,000 – $4,000</div>
+          <div class="chip" data-value="3" onclick="toggleSingle(this,'budget')" data-i18n="plan.q.budget.3">$4,000 – $6,000</div>
+          <div class="chip" data-value="4" onclick="toggleSingle(this,'budget')" data-i18n="plan.q.budget.4">$6,000+</div>
+        </div>
+      </div>
+
+      <div class="qa-block sub-question" id="subq-styles" data-sub-index="3" style="display:none;">
+        <h3><span data-i18n="plan.q.styles.title">What draws you in?</span> <span style="font-weight:300; color:var(--text-faint); font-size:13px;" data-i18n="plan.q.styles.note">(choose as many as apply)</span></h3>
+        <div class="chip-row" data-group="styles">
+          <div class="chip" data-value="culture" onclick="toggleMulti(this,'styles')" data-i18n="plan.q.styles.culture">Culture &amp; history</div>
+          <div class="chip" data-value="nature" onclick="toggleMulti(this,'styles')" data-i18n="plan.q.styles.nature">Nature &amp; adventure</div>
+          <div class="chip" data-value="relaxation" onclick="toggleMulti(this,'styles')" data-i18n="plan.q.styles.relaxation">Relaxation</div>
+          <div class="chip" data-value="food" onclick="toggleMulti(this,'styles')" data-i18n="plan.q.styles.food">Food &amp; markets</div>
+          <div class="chip" data-value="luxury" onclick="toggleMulti(this,'styles')" data-i18n="plan.q.styles.luxury">Luxury &amp; privacy</div>
+        </div>
+      </div>
+
+      <div class="qa-block sub-question" id="subq-group" data-sub-index="4" style="display:none;">
+        <h3 data-i18n="plan.q.group.title">Who's travelling?</h3>
+        <div class="chip-row" data-group="group">
+          <div class="chip" data-value="solo" onclick="toggleSingle(this,'group')" data-i18n="plan.q.group.solo">Solo</div>
+          <div class="chip" data-value="couple" onclick="toggleSingle(this,'group')" data-i18n="plan.q.group.couple">Couple</div>
+          <div class="chip" data-value="family" onclick="toggleSingle(this,'group')" data-i18n="plan.q.group.family">Family</div>
+          <div class="chip" data-value="smallgroup" onclick="toggleSingle(this,'group')" data-i18n="plan.q.group.smallgroup">Small group</div>
+        </div>
+      </div>
+
+      <div class="wizard-actions">
+        <button class="btn-secondary" id="subqBackBtn" onclick="subStepBack()" data-i18n="plan.back">← Back</button>
+        <button class="btn-primary-btn" id="subqNextBtn" onclick="subStepNext()" disabled>Continue →</button>
+      </div>
+    </div>
+
+    <!-- STEP 3: RESULTS -->
+    <div class="wizard-panel" id="panel-3">
+      <div class="results-layout">
+        <div class="filters-panel">
+          <h4 data-i18n="plan.filters.title">Refine results</h4>
+
+          <div class="filter-group">
+            <label for="maxPrice"><span data-i18n="plan.filters.maxPrice">Max price per person:</span> <span id="maxPriceLabel"></span></label>
+            <input type="range" id="maxPrice" min="1000" max="8000" step="100" oninput="renderResults()">
+          </div>
+
+          <div class="filter-group">
+            <label data-i18n="plan.filters.style">Style</label>
+            <div class="filter-chip-row" id="filterStyles"></div>
+          </div>
+
+          <div class="filter-group">
+            <label for="sortSelect" data-i18n="plan.filters.sort">Sort by</label>
+            <select class="sort-select" id="sortSelect" onchange="renderResults()">
+              <option value="price-asc" data-i18n="plan.filters.sort.priceAsc">Price: low to high</option>
+              <option value="price-desc" data-i18n="plan.filters.sort.priceDesc">Price: high to low</option>
+              <option value="days-asc" data-i18n="plan.filters.sort.daysAsc">Duration: shortest first</option>
+              <option value="days-desc" data-i18n="plan.filters.sort.daysDesc">Duration: longest first</option>
+            </select>
+          </div>
+
+          <button class="btn-secondary" style="width:100%;" onclick="goToStep(2)" data-i18n="plan.filters.adjust">← Adjust preferences</button>
+        </div>
+
+        <div>
+          <div class="results-count" id="resultsCount"></div>
+          <div id="resultsList"></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <div class="container footer-inner">
+    <div class="footer-logo">Gen.T</div>
+    <ul class="footer-links">
+      <li><a href="philosophy.html" data-i18n="nav.philosophy">Philosophy</a></li>
+      <li><a href="journeys.html" data-i18n="nav.journeys">Journeys</a></li>
+      <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+    </ul>
+    <div class="footer-fine" data-i18n="footer.copy">© 2026 GEN.T TRAVEL — TASHKENT</div>
+  </div>
+</footer>
+
+<script src="translations.js"></script>
+<script src="script.js"></script>
+<script src="tours-data.js"></script>
+<script src="plan.js"></script>
+</body>
+</html>

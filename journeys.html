@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Journeys — Gen.T</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header id="siteHeader" class="scrolled">
+  <div class="container">
+    <nav>
+      <a href="index.html" class="logo">Gen<span>.</span>T</a>
+      <ul class="nav-links">
+        <li><a href="philosophy.html" data-i18n="nav.philosophy">Philosophy</a></li>
+        <li><a href="journeys.html" class="active" data-i18n="nav.journeys">Journeys</a></li>
+        <li><a href="process.html" data-i18n="nav.process">Process</a></li>
+        <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+            <div class="nav-right">
+        <a href="plan.html" class="nav-cta" data-i18n="nav.beginJourney">Begin a Journey</a>
+      <div class="header-controls">
+        <div class="lang-switch">
+          <button class="lang-btn" data-lang="en" onclick="applyLanguage('en')">EN</button>
+          <button class="lang-btn" data-lang="ru" onclick="applyLanguage('ru')">RU</button>
+          <button class="lang-btn" data-lang="uz" onclick="applyLanguage('uz')">UZ</button>
+        </div>
+        <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme">☾</button>
+      </div>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container page-hero-inner">
+    <div class="eyebrow" data-i18n="journeys.hero.eyebrow">RECENT ROUTES</div>
+    <h1 data-i18n="journeys.hero.h1">Journeys we've designed and run.</h1>
+    <p class="lede" data-i18n="journeys.hero.lede">Each one built from scratch for a single traveller or family — not resold as a template. Use these as a starting point for what's possible, not a fixed menu.</p>
+  </div>
+</section>
+
+<section class="journeys" style="padding-top:90px;">
+  <div class="container">
+    <div class="journeys-page-grid">
+
+      <div class="journey-card">
+        <div class="journey-code">TAS <span class="arrow">→</span> FCO</div>
+        <h3 data-i18n="tour.out-slow-italy.title">Slow Italy</h3>
+        <p>Three weeks off the Amalfi crowds — Le Marche farmhouses, a private sommelier in Piedmont, and a villa outside Lucca with no other guests.</p>
+        <div class="journey-meta"><span>18 <span data-i18n="tag.days">DAYS</span></span><span data-i18n="tag.private">PRIVATE</span></div>
+      </div>
+
+      <div class="journey-card">
+        <div class="journey-code">TAS <span class="arrow">→</span> KYO</div>
+        <h3 data-i18n="tour.out-japan-offseason.title">Japan, Off-Season</h3>
+        <p>Kyoto before the cherry blossoms, a ryokan reserved a year out, and three days in the Iya Valley most guidebooks skip entirely.</p>
+        <div class="journey-meta"><span>14 <span data-i18n="tag.days">DAYS</span></span><span data-i18n="tag.family">FAMILY</span></div>
+      </div>
+
+      <div class="journey-card">
+        <div class="journey-code">TAS <span class="arrow">→</span> CPT</div>
+        <h3 data-i18n="tour.out-cape-winelands.title">Cape to Winelands</h3>
+        <p>A private driver-guide for the Cape, a working stay on a Franschhoek estate, and a final week in the Karoo under genuinely dark skies.</p>
+        <div class="journey-meta"><span>12 <span data-i18n="tag.days">DAYS</span></span><span data-i18n="tag.couple">COUPLE</span></div>
+      </div>
+
+      <div class="journey-card">
+        <div class="journey-code">TAS <span class="arrow">→</span> UIO</div>
+        <h3 data-i18n="tour.out-andes-amazon.title">Andes to Amazon</h3>
+        <p>Quito's old town, a hacienda at altitude, then five days at a research-run lodge deep in the Ecuadorian Amazon.</p>
+        <div class="journey-meta"><span>16 <span data-i18n="tag.days">DAYS</span></span><span data-i18n="tag.smallgroup">SMALL GROUP</span></div>
+      </div>
+
+      <div class="journey-card">
+        <div class="journey-code">TAS <span class="arrow">→</span> IST</div>
+        <h3 data-i18n="tour.out-anatolia.title">Anatolia, Unhurried</h3>
+        <p>Istanbul for four days, then east — Cappadocia at dawn, a night with a nomadic family near Van, and the black-stone churches of Kars.</p>
+        <div class="journey-meta"><span>11 <span data-i18n="tag.days">DAYS</span></span><span data-i18n="tag.private">PRIVATE</span></div>
+      </div>
+
+      <div class="journey-card">
+        <div class="journey-code">TAS <span class="arrow">→</span> RKV</div>
+        <h3 data-i18n="tour.out-iceland-interior.title">Iceland's Interior</h3>
+        <p>The highland F-roads in a private 4x4, geothermal valleys with no signage, and three nights watching for aurora from a glass-roofed hut.</p>
+        <div class="journey-meta"><span>9 <span data-i18n="tag.days">DAYS</span></span><span data-i18n="tag.couple">COUPLE</span></div>
+      </div>
+
+      <div class="journey-card">
+        <div class="journey-code">TAS <span class="arrow">→</span> KTM</div>
+        <h3 data-i18n="tour.out-himalayan-foothills.title">Himalayan Foothills</h3>
+        <p>A slow trek through the Annapurna foothills with a private guide, tea-house stays chosen for their families rather than their views, and four days in the Kathmandu Valley's older towns.</p>
+        <div class="journey-meta"><span>15 <span data-i18n="tag.days">DAYS</span></span><span data-i18n="tag.smallgroup">SMALL GROUP</span></div>
+      </div>
+
+      <div class="journey-card">
+        <div class="journey-code">TAS <span class="arrow">→</span> LIM</div>
+        <h3 data-i18n="tour.out-peru-trail.title">Peru, Beyond the Trail</h3>
+        <p>Lima's food markets, a private train to a lesser-known Sacred Valley entrance, and two nights with a weaving cooperative outside Cusco.</p>
+        <div class="journey-meta"><span>13 <span data-i18n="tag.days">DAYS</span></span><span data-i18n="tag.family">FAMILY</span></div>
+      </div>
+
+      <div class="journey-card">
+        <div class="journey-code">TAS <span class="arrow">→</span> MPM</div>
+        <h3 data-i18n="tour.out-mozambique-coast.title">Mozambique Coast</h3>
+        <p>A dhow crossing to a private island, a marine biologist-led reef survey, and a final stretch on the mainland with no set schedule at all.</p>
+        <div class="journey-meta"><span>10 <span data-i18n="tag.days">DAYS</span></span><span data-i18n="tag.couple">COUPLE</span></div>
+      </div>
+
+    </div>
+
+    <div style="text-align:center; margin-top:70px;">
+      <div class="eyebrow" style="margin-bottom:14px;" data-i18n="journeys.notFound.eyebrow">DON'T SEE YOUR DESTINATION</div>
+      <h2 style="font-size:26px; margin-bottom:24px;" data-i18n="journeys.notFound.h2">If we haven't been there, we'll say so.</h2>
+      <a href="plan.html" class="btn-primary" data-i18n="journeys.notFound.cta">Tell us where you're curious about →</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container footer-inner">
+    <div class="footer-logo">Gen.T</div>
+    <ul class="footer-links">
+      <li><a href="philosophy.html" data-i18n="nav.philosophy">Philosophy</a></li>
+      <li><a href="journeys.html" data-i18n="nav.journeys">Journeys</a></li>
+      <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+    </ul>
+    <div class="footer-fine" data-i18n="footer.copy">© 2026 GEN.T TRAVEL — TASHKENT</div>
+  </div>
+</footer>
+
+<script src="translations.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

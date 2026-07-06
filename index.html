@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gen.T — Bespoke Travel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header id="siteHeader">
+  <div class="container">
+    <nav>
+      <a href="index.html" class="logo">Gen<span>.</span>T</a>
+      <ul class="nav-links">
+        <li><a href="philosophy.html" data-i18n="nav.philosophy">Philosophy</a></li>
+        <li><a href="journeys.html" data-i18n="nav.journeys">Journeys</a></li>
+        <li><a href="process.html" data-i18n="nav.process">Process</a></li>
+        <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+            <div class="nav-right">
+        <a href="plan.html" class="nav-cta" data-i18n="nav.beginJourney">Begin a Journey</a>
+      <div class="header-controls">
+        <div class="lang-switch">
+          <button class="lang-btn" data-lang="en" onclick="applyLanguage('en')">EN</button>
+          <button class="lang-btn" data-lang="ru" onclick="applyLanguage('ru')">RU</button>
+          <button class="lang-btn" data-lang="uz" onclick="applyLanguage('uz')">UZ</button>
+        </div>
+        <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme">☾</button>
+      </div>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="container hero-inner">
+    <div class="eyebrow" data-i18n="home.eyebrow">GEN.T — BESPOKE TRAVEL, FROM TASHKENT TO THE WORLD</div>
+    <h1 data-i18n-html="home.h1">Journeys built<br>around <em>you</em>,<br>not a brochure.</h1>
+    <p class="lede" data-i18n="home.lede">We design private itineraries for travellers who've outgrown package tours — researched, routed, and refined by people who've actually been there.</p>
+    <div class="hero-actions">
+      <a href="plan.html" class="btn-primary" data-i18n="home.ctaBegin">Begin a Journey →</a>
+      <a href="journeys.html" class="btn-ghost" data-i18n="home.ctaSeeRoutes">See recent routes</a>
+    </div>
+
+    <div class="route-wrap" aria-hidden="true">
+      <svg class="route-svg" viewBox="0 0 1120 120" preserveAspectRatio="none">
+        <path class="route-path" d="M20,90 C 220,10 340,110 520,50 S 820,20 1100,70" />
+        <g class="wp"><circle cx="20" cy="90" r="4"></circle><text x="20" y="112">TAS</text></g>
+        <g class="wp"><circle cx="410" cy="72" r="4"></circle><text x="410" y="94">FCO</text></g>
+        <g class="wp"><circle cx="760" cy="34" r="4"></circle><text x="760" y="56">KYO</text></g>
+        <g class="wp"><circle cx="1100" cy="70" r="4"></circle><text x="1078" y="94">CPT</text></g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="philosophy" id="philosophy">
+  <div class="container philosophy-grid">
+    <div>
+      <div class="eyebrow" style="margin-bottom:18px;" data-i18n="home.philosophy.eyebrow">OUR PHILOSOPHY</div>
+      <h2 data-i18n="home.philosophy.h2">Travel is a form of research.</h2>
+    </div>
+    <div class="body-text">
+      <p data-i18n="home.philosophy.p">Most agencies sell you someone else's itinerary. We start from a conversation — what you're curious about, what pace you actually enjoy, what "well spent" means to you — and build a route no one else is running that week.</p>
+      <p><a href="philosophy.html" class="btn-ghost" data-i18n="home.philosophy.readMore">Read our full philosophy →</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="journeys" id="journeys">
+  <div class="container">
+    <div class="section-head">
+      <h2 data-i18n="home.journeys.h2">Recent routes</h2>
+      <p data-i18n="home.journeys.p">A sample of journeys we've designed and run in the past year.</p>
+    </div>
+    <div class="journey-grid">
+
+      <div class="journey-card">
+        <div class="journey-code">TAS <span class="arrow">→</span> FCO</div>
+        <h3 data-i18n="tour.out-slow-italy.title">Slow Italy</h3>
+        <p>Three weeks off the Amalfi crowds — Le Marche farmhouses, a private sommelier in Piedmont, and a villa outside Lucca with no other guests.</p>
+        <div class="journey-meta"><span>18 <span data-i18n="tag.days">DAYS</span></span><span data-i18n="tag.private">PRIVATE</span></div>
+      </div>
+
+      <div class="journey-card">
+        <div class="journey-code">TAS <span class="arrow">→</span> KYO</div>
+        <h3 data-i18n="tour.out-japan-offseason.title">Japan, Off-Season</h3>
+        <p>Kyoto before the cherry blossoms, a ryokan reserved a year out, and three days in the Iya Valley most guidebooks skip entirely.</p>
+        <div class="journey-meta"><span>14 <span data-i18n="tag.days">DAYS</span></span><span data-i18n="tag.family">FAMILY</span></div>
+      </div>
+
+      <div class="journey-card">
+        <div class="journey-code">TAS <span class="arrow">→</span> CPT</div>
+        <h3 data-i18n="tour.out-cape-winelands.title">Cape to Winelands</h3>
+        <p>A private driver-guide for the Cape, a working stay on a Franschhoek estate, and a final week in the Karoo under genuinely dark skies.</p>
+        <div class="journey-meta"><span>12 <span data-i18n="tag.days">DAYS</span></span><span data-i18n="tag.couple">COUPLE</span></div>
+      </div>
+
+    </div>
+    <div style="margin-top:40px; text-align:center;">
+      <a href="journeys.html" class="btn-primary" data-i18n="home.journeys.seeAll">See all journeys →</a>
+    </div>
+  </div>
+</section>
+
+<section class="process" id="process">
+  <div class="container">
+    <div class="section-head">
+      <h2 data-i18n="home.process.h2">How a journey gets built</h2>
+      <p data-i18n="home.process.p">Three stages, always in this order.</p>
+    </div>
+    <div class="process-grid">
+      <div class="process-step">
+        <div class="num" data-i18n="process.step1.num">01 — CONSULTATION</div>
+        <h3 data-i18n="process.step1.title">We ask, you talk</h3>
+        <p data-i18n="process.step1.desc">A conversation, not a questionnaire. We're listening for pace, curiosity, and what's gone wrong on past trips.</p>
+        <div class="process-line"></div>
+      </div>
+      <div class="process-step">
+        <div class="num" data-i18n="process.step2.num">02 — DESIGN</div>
+        <h3 data-i18n="process.step2.title">We route it properly</h3>
+        <p data-i18n="process.step2.desc">A named specialist drafts the itinerary, checks it against their own notes from the ground, and revises it with you.</p>
+        <div class="process-line"></div>
+      </div>
+      <div class="process-step">
+        <div class="num" data-i18n="process.step3.num">03 — DEPARTURE</div>
+        <h3 data-i18n="process.step3.title">We stay reachable</h3>
+        <p data-i18n="process.step3.desc">A direct line to your specialist for the length of the trip — not a call centre, not a chatbot.</p>
+        <div class="process-line"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="quote-section">
+  <div class="container">
+    <blockquote data-i18n="quote.text">"They asked what I actually wanted from the trip — not what package I wanted to buy. I've never had that conversation with a travel agency before."</blockquote>
+    <cite data-i18n="quote.cite">— TRAVELLER, JAPAN ITINERARY, 2025</cite>
+  </div>
+</section>
+
+<footer>
+  <div class="container footer-inner">
+    <div class="footer-logo">Gen.T</div>
+    <ul class="footer-links">
+      <li><a href="philosophy.html" data-i18n="nav.philosophy">Philosophy</a></li>
+      <li><a href="journeys.html" data-i18n="nav.journeys">Journeys</a></li>
+      <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+    </ul>
+    <div class="footer-fine" data-i18n="footer.copy">© 2026 GEN.T TRAVEL — TASHKENT</div>
+  </div>
+</footer>
+
+<script src="translations.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Process — Gen.T</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header id="siteHeader" class="scrolled">
+  <div class="container">
+    <nav>
+      <a href="index.html" class="logo">Gen<span>.</span>T</a>
+      <ul class="nav-links">
+        <li><a href="philosophy.html" data-i18n="nav.philosophy">Philosophy</a></li>
+        <li><a href="journeys.html" data-i18n="nav.journeys">Journeys</a></li>
+        <li><a href="process.html" class="active" data-i18n="nav.process">Process</a></li>
+        <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+            <div class="nav-right">
+        <a href="plan.html" class="nav-cta" data-i18n="nav.beginJourney">Begin a Journey</a>
+      <div class="header-controls">
+        <div class="lang-switch">
+          <button class="lang-btn" data-lang="en" onclick="applyLanguage('en')">EN</button>
+          <button class="lang-btn" data-lang="ru" onclick="applyLanguage('ru')">RU</button>
+          <button class="lang-btn" data-lang="uz" onclick="applyLanguage('uz')">UZ</button>
+        </div>
+        <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme">☾</button>
+      </div>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container page-hero-inner">
+    <div class="eyebrow" data-i18n="process.hero.eyebrow">HOW IT WORKS</div>
+    <h1 data-i18n="process.hero.h1">How a journey gets built.</h1>
+    <p class="lede" data-i18n="process.hero.lede">Three stages, always in this order — because good itineraries can't be rushed backwards from a booking deadline.</p>
+  </div>
+</section>
+
+<section class="process" style="background:var(--ivory); color:var(--ink); padding-top:90px;">
+  <div class="container">
+    <div class="process-grid">
+      <div class="process-step">
+        <div class="num" style="color:var(--brass);" data-i18n="process.step1.num">01 — CONSULTATION</div>
+        <h3 style="color:var(--night);" data-i18n="process.step1.title">We ask, you talk</h3>
+        <p style="color:var(--text-body);" data-i18n="process.step1.longdesc">A conversation, not a questionnaire. We're listening for pace, curiosity, and what's gone wrong on past trips — usually 30 to 45 minutes, by call or in person if you're in Tashkent.</p>
+        <div class="process-line" style="background:linear-gradient(90deg, var(--brass) 0%, transparent 100%);"></div>
+      </div>
+      <div class="process-step">
+        <div class="num" style="color:var(--brass);" data-i18n="process.step2.num">02 — DESIGN</div>
+        <h3 style="color:var(--night);" data-i18n="process.step2.title">We route it properly</h3>
+        <p style="color:var(--text-body);" data-i18n="process.step2.longdesc">A named specialist — someone who has actually travelled that route — drafts the itinerary, checks it against their own notes from the ground, and revises it with you until it fits.</p>
+        <div class="process-line" style="background:linear-gradient(90deg, var(--brass) 0%, transparent 100%);"></div>
+      </div>
+      <div class="process-step">
+        <div class="num" style="color:var(--brass);" data-i18n="process.step3.num">03 — DEPARTURE</div>
+        <h3 style="color:var(--night);" data-i18n="process.step3.title">We stay reachable</h3>
+        <p style="color:var(--text-body);" data-i18n="process.step3.longdesc">A direct line to your specialist for the length of the trip — not a call centre, not a chatbot. If a flight changes or a plan needs adjusting mid-trip, you're calling someone who already knows the itinerary.</p>
+        <div class="process-line" style="background:linear-gradient(90deg, var(--brass) 0%, transparent 100%);"></div>
+      </div>
+    </div>
+
+    <div style="max-width:640px; margin:80px auto 0; text-align:center;">
+      <h2 style="font-size:26px; color:var(--night); margin-bottom:16px;" data-i18n="process.timeline.h2">A rough timeline</h2>
+      <p style="color:var(--text-body); font-weight:300; font-size:15px;" data-i18n="process.timeline.p">Most journeys take two to four weeks from first conversation to a confirmed itinerary, and we generally ask for at least eight weeks' notice before departure — longer for journeys during peak season or requiring reservations made a year out, like certain ryokans and lodges.</p>
+    </div>
+
+    <div style="text-align:center; margin-top:60px;">
+      <a href="plan.html" class="btn-primary" data-i18n="home.ctaBegin">Begin a Journey →</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container footer-inner">
+    <div class="footer-logo">Gen.T</div>
+    <ul class="footer-links">
+      <li><a href="philosophy.html" data-i18n="nav.philosophy">Philosophy</a></li>
+      <li><a href="journeys.html" data-i18n="nav.journeys">Journeys</a></li>
+      <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+    </ul>
+    <div class="footer-fine" data-i18n="footer.copy">© 2026 GEN.T TRAVEL — TASHKENT</div>
+  </div>
+</footer>
+
+<script src="translations.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Philosophy — Gen.T</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header id="siteHeader" class="scrolled">
+  <div class="container">
+    <nav>
+      <a href="index.html" class="logo">Gen<span>.</span>T</a>
+      <ul class="nav-links">
+        <li><a href="philosophy.html" class="active" data-i18n="nav.philosophy">Philosophy</a></li>
+        <li><a href="journeys.html" data-i18n="nav.journeys">Journeys</a></li>
+        <li><a href="process.html" data-i18n="nav.process">Process</a></li>
+        <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+            <div class="nav-right">
+        <a href="plan.html" class="nav-cta" data-i18n="nav.beginJourney">Begin a Journey</a>
+      <div class="header-controls">
+        <div class="lang-switch">
+          <button class="lang-btn" data-lang="en" onclick="applyLanguage('en')">EN</button>
+          <button class="lang-btn" data-lang="ru" onclick="applyLanguage('ru')">RU</button>
+          <button class="lang-btn" data-lang="uz" onclick="applyLanguage('uz')">UZ</button>
+        </div>
+        <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme">☾</button>
+      </div>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container page-hero-inner">
+    <div class="eyebrow" data-i18n="philosophy.hero.eyebrow">OUR PHILOSOPHY</div>
+    <h1 data-i18n="philosophy.hero.h1">Travel is a form of research.</h1>
+    <p class="lede" data-i18n="philosophy.hero.lede">Why we don't sell packages, why our destination list is short on purpose, and what we actually mean by "bespoke."</p>
+  </div>
+</section>
+
+<section class="philosophy" style="padding-top:90px;">
+  <div class="container">
+    <div class="philosophy-grid" style="grid-template-columns:1fr; max-width:720px; margin:0 auto;">
+      <div class="body-text">
+        <p data-i18n="philosophy.p1">Most agencies sell you someone else's itinerary — a route assembled from a supplier catalogue, priced to move volume, identical to what the last three clients bought. We start from a different place: a real conversation about what you're curious about, what pace you actually enjoy on a trip, and what "well spent" means to you specifically.</p>
+        <p data-i18n="philosophy.p2">That conversation is the actual product. Everything after it — flights, drivers, the villa outside Lucca with no other guests — is just execution. If we get the conversation wrong, no amount of five-star logistics fixes it.</p>
+        <p data-i18n="philosophy.p3">We keep our list of destinations short on purpose. Every journey we offer has been walked, eaten through, and re-routed by our own team, not pulled from a wholesaler's brochure. If one of our specialists hasn't personally stood in the Iya Valley or driven the F-roads through Iceland's interior, it doesn't go on the list. That's the only way we're comfortable putting our name on it.</p>
+        <p data-i18n="philosophy.p4">"Bespoke" gets used loosely in this industry — often it just means a template with your name inserted. For us it means the itinerary didn't exist before your conversation with us, and won't be sold again to anyone else in the same form. We'd rather run twelve journeys a year that we designed properly than a hundred we half-adapted from stock.</p>
+        <p data-i18n="philosophy.p5">None of this makes us the fastest or cheapest way to book a trip. It makes us a better way to plan one, for people who've already tried the fast, cheap way and found it left something out.</p>
+      </div>
+    </div>
+    <div style="text-align:center; margin-top:60px;">
+      <a href="plan.html" class="btn-primary" data-i18n="philosophy.cta">Start a conversation →</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container footer-inner">
+    <div class="footer-logo">Gen.T</div>
+    <ul class="footer-links">
+      <li><a href="philosophy.html" data-i18n="nav.philosophy">Philosophy</a></li>
+      <li><a href="journeys.html" data-i18n="nav.journeys">Journeys</a></li>
+      <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+    </ul>
+    <div class="footer-fine" data-i18n="footer.copy">© 2026 GEN.T TRAVEL — TASHKENT</div>
+  </div>
+</footer>
+
+<script src="translations.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
